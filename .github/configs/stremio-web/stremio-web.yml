@@ -1,12 +1,12 @@
 repo: https://github.com/Stremio/stremio-web
 
 # renovate: datasource=github-releases depName=Stremio/stremio-web
-ref: v5.2.0
+ref: v6.2.0
 
 image_name: stremio-web
 
 # renovate: datasource=github-releases depName=Stremio/stremio-web
-image_tag: 5.2.0,latest
+image_tag: 6.2.0,latest
 
 build_context: .
 
