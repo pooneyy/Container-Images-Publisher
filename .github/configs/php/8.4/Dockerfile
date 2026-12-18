@@ -1,6 +1,6 @@
 #Reference Links ：https://github.com/docker-library/php/issues/926#issuecomment-567230723
 
-FROM php:8.4.28-fpm-bookworm
+FROM php:8.4.29-fpm-bookworm
 
 ARG UNAME=www-data
 ARG UGROUP=www-data
